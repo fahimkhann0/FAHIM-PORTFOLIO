@@ -1,0 +1,10 @@
+.hacker { position: fixed; inset: 0; z-index: 10; display: flex; flex-direction: column; background: #000; color: #00ff66; font-family: Consolas, monospace; animation: glitch .5s steps(5); }
+.hacker canvas { position: absolute; inset: 0; pointer-events: none; }
+.hacker .screen { position: relative; flex: 1; overflow-y: auto; padding: 24px; text-shadow: 0 0 8px #00ff66; }
+.hacker .bar { position: relative; padding: 16px 24px; background: #000d; border-top: 1px solid #00ff6655; }
+.hacker .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+.hacker button { margin: 0; padding: 6px 14px; font: inherit; color: #00ff66; background: transparent; border: 1px solid #00ff66; border-radius: 4px; box-shadow: none; }
+.hacker button:hover { background: #00ff66; color: #000; transform: none; box-shadow: 0 0 12px #00ff66; }
+.hacker form { display: flex; gap: 10px; }
+.hacker input { flex: 1; background: transparent; border: 0; outline: 0; color: #00ff66; font: inherit; font-size: 16px; }
+@keyframes glitch { 0% { transform: translateX(-20px); filter: invert(1); } 40% { transform: translateX(15px) skewX(10deg); } 70% { transform: translateX(-8px); filter: hue-rotate(90deg); } }

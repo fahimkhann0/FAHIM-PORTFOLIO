@@ -1,0 +1,11 @@
+.plist { display: flex; flex-direction: column; gap: 14px; }
+.project:hover { transform: translateY(-3px); }
+.project.open { border-color: #22d3ee; box-shadow: 0 0 35px #06b6d455; }
+.phead { display: flex; gap: 16px; align-items: center; cursor: pointer; }
+.arrow { font: bold 24px monospace; color: #f472b6; transition: transform .3s; }
+.open .arrow { transform: rotate(90deg); }
+.pbody { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .4s; }
+.open .pbody { grid-template-rows: 1fr; }
+.pbody ul { overflow: hidden; min-height: 0; padding-left: 40px; }
+.pbody li:first-child { margin-top: 14px; }
+.pbody li::marker { color: #22d3ee; }
